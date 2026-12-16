@@ -109,3 +109,18 @@ def test_naturalsize_zero() -> None:
 
 def test_naturalsize_custom_format_rounding_at_unit_boundary() -> None:
     assert humanize.naturalsize(999_500, format="%.0f") == "1 MB"
+
+
+@pytest.mark.parametrize(
+    ("byte_count", "expected"),
+    [(0, "0 Bytes"), (1, "1 Byte"), (3, "3 Bytes")],
+)
+def test_naturalsize_basic_counts_aaa(byte_count: int, expected: str) -> None:
+    # Arrange
+    value = byte_count
+
+    # Act
+    result = humanize.naturalsize(value)
+
+    # Assert
+    assert result == expected

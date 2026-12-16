@@ -101,3 +101,7 @@ def test_naturalsize(test_args: list[int] | list[int | bool], expected: str) -> 
         test_args[0] = f"-{test_args[0]}"
 
     assert humanize.naturalsize(*test_args) == "-" + expected
+
+
+def test_naturalsize_zero() -> None:
+    assert humanize.naturalsize(0) == "0 Bytes"

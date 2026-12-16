@@ -141,3 +141,7 @@ def test_naturalsize_edge_cases(value: int | float, expected: str) -> None:
 
 def test_naturalsize_integer_larger_than_float_range() -> None:
     assert humanize.naturalsize(10**400) == "1.0e+370 QB"
+
+
+def test_naturalsize_large_integer_custom_precision() -> None:
+    assert humanize.naturalsize(10**400, format="%.2f") == "1.00e+370 QB"

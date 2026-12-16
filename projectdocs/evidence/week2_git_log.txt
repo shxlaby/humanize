@@ -1,0 +1,1133 @@
+14c3654 Use the European Portuguese plural rule for pt_PT (#552)
+aef16ca Better translation for hi_IN billion word (#551)
+465744d Add Tamil (ta_IN) translation (#550)
+4816b46 Add Hindi (hi_IN) locale (#546)
+f30a03f Stop testing PyPy3.11 (#547)
+8faaddc Remove Tidelift links (#543)
+4e508a3 Update github-actions and reduce frequency to quarterly (#531)
+1d7e787 Update dependency pymdown-extensions to v13 (#533)
+12507ae Update dependency mypy to v2.4.1 (#530)
+74f1c4a Fix and complete the Korean translations (#528)
+a950045 Correct clamp annotations for callable formatters and None (#516)
+4b806c4 Omit `.po` line numbers to prevent churn when code shifts (#517)
+82f617b Docstrings: correct locale activation return type and thread scope (#442)
+dbcc6ed Docs: clarify metric prefix selection examples (#469)
+22b8da7 Complete missing Simplified Chinese translations (#472)
+418a6ae Correct Chinese quadrillion translations (#473)
+3c7fea5 Add support for Python 3.16 (#515)
+49cfbf6 Re-enable doctest
+874eeb7 Fix untranslated `filesize` units and compile catalogs in tox (#514)
+f9fa3e1 Add support for Python 3.16
+35ec6a7 Add catalogues check to CI
+07bb202 Use Babel to compile catalogues via tox.ini
+a0c1bf2 scripts/update-translations.sh
+216edb9 Use _N to localise filesize suffixes
+2ee2a83 Lock GitHub Actions workflows (#513)
+16a4a16 README: fix the new locale catalog path (#445)
+318888d Fix `OverflowError` in `naturaltime`/`precisedelta` for far-future dates (#479)
+d16e635 Use "sonra" for future times in Turkish (#501)
+38d9d91 Update github-actions (#499)
+60cf961 Update docs/requirements.txt (#494)
+4825e53 Update dependency mypy to v2.4.0 (#495)
+6b817b9 Benchmark with Python 3.15 (#483)
+cd41f2b Update github-actions (#482)
+c7045b1 Document local test setup and pytest commands (#435)
+5f991f6 docs: align the naturaldelta example with minute rounding (#410)
+a2006ea Use Turkish numeric separators (#465)
+b5ba01b Fix Persian future-time wording and locale metadata (#461)
+62aba2b Translate byte-size labels into Persian (#464)
+65c4997 Complete and fix the Bengali (bn_BD) translation (#471)
+785e5dc [pre-commit.ci] pre-commit autoupdate (#444)
+6ed367f Drop support for EOL Python 3.10 (#440)
+8bf85bb Update config
+4d13dd5 Test PyPy3.12
+71c730d Drop support for EOL Python 3.10
+1a04966 Update dependency pymdown-extensions to v12 (#422)
+e223f9e Update github-actions (#421)
+392aef7 Fix `naturaldelta` truncating years instead of rounding (#295)
+ca892b3 Fix `intword()` rounding carry for very large numbers (#346)
+f971127 Fix `naturaldelta` doctest (#402)
+ffdf407 Support general iterables in `natural_list` (#381)
+bada0f8 Fix translation loss during catalog updates (#391)
+e46732e Fix `metric()` showing an extra significant digit on rounding carry (#359)
+984526c Fix intcomma overflow for large Python integers (#392)
+14965a7 Remove the leftover format placeholder from `intword` units (#382)
+57fbacc Use a comma as the fr_FR decimal separator (#378)
+2ad3641 Defer importing `math` in `filesize.py` (#397)
+3201e70 Update dependency mypy to v2.3.1 (#386)
+9240238 Update github-actions (#388)
+6936b52 Update dependency pymdown-extensions to v11.0.2 (#387)
+b48b37b Return non-finite floats unchanged from naturaldelta (#334)
+08cf2c3 Fix fractional() emitting degenerate output when the fraction rounds to a whole (#354)
+e1a5c7c Re-profile contributors on re-open (#385)
+7c98e00 Update deploy actions for metadata version 2.5 (#384)
+52f526d Profile contributors (#383)
+ce4147b Update github-actions (#370)
+8a01306 Update dependency mypy to v2.3.0 (#369)
+9140152 Update docs/requirements.txt (#368)
+42b4a1d Add Sinhala (si_LK) locale (#360)
+c3a124c [pre-commit.ci] pre-commit autoupdate (#347)
+4c85c35 Update CodSpeedHQ/action action to v4.18.1 (#341)
+ea0b231 Update actions/setup-python action to v6.3.0 (#340)
+b3eec21 Update dependency pymdown-extensions to v11 (#337)
+0d0a80b Update github-actions (#338)
+3c577d7 Add test for exact googol (10**100) in `intword()` (#304)
+52609bf Drop experimental Python 3.13 free-threaded (#336)
+8a47cb4 Lazy imports for Python 3.15+ (#335)
+823ad60 Fix `naturalsize()` rounding rollover at unit boundaries (#329)
+7574e0c Carry `metric()` to the next SI prefix when rounding reaches 1000 (#328)
+c2c410c Stop printing two minus signs in fractional for a negative mixed number (#320)
+976484a Fix typo in i18n.activate() docstring (#325)
+d333afd Update release-drafter/release-drafter action to v7.3.1 (#324)
+d07d77e Update dependency mypy to v2 (#323)
+15eb4cc Update github-actions (#322)
+0a06a3d Return an empty string from `natural_list` for an empty list (#318)
+013969a Update dependency pymdown-extensions to v10.21.3 [SECURITY] (#317)
+bde649f Performance improvements: 1.07x - 8.4x (#315)
+e7c04f4 Refactor: simplify `scientific()` and extract `_SUPERSCRIPT_MAP` constant (#313)
+55dc47c Benchmark on CodSpeed (#314)
+877e1fd Update dependency mkdocstrings to v1.0.4 (#311)
+3eac098 Update dependency mypy to v1.20.2 (#312)
+482b613 Hash pin GitHub Actions (#310)
+32748c2 Update github-actions (#309)
+b8b3258 Fix Arabic translation (#307)
+4898365 [pre-commit.ci] pre-commit autoupdate (#306)
+38532ba Update github-actions (#305)
+92b4117 Add Latvian language localization (#301)
+aab9dab Update dependency pymdown-extensions to v10.21.2 (#303)
+ad74ae2 Fix Spanish large number translations to use long scale (#302)
+85bb7e7 Update docs/requirements.txt (#298)
+a47a89e fix: handle tz-aware datetimes in naturalday and naturaldate (#297)
+b172d67 Add i18n support for `naturalsize()` and French translation (#294)
+471cd9b Update docs/requirements.txt (#293)
+c470ba3 Update docs/requirements.txt
+c2b096a [pre-commit.ci] pre-commit autoupdate (#292)
+da487c7 [pre-commit.ci] pre-commit autoupdate
+6a972a1 Migrate Renovate config (#291)
+14ac6d3 [pre-commit.ci] auto fixes from pre-commit.com hooks
+7dca69d Migrate config .github/renovate.json
+d0dea2b Update actions/download-artifact action to v7 (#290)
+2ae5d90 Update dependency pymdown-extensions to v10.19.1 (#289)
+a10fd57 Update dependency mypy to v1.19.1 (#288)
+5a0686d Update actions/download-artifact action to v7
+7c607b8 Update dependency pymdown-extensions to v10.19.1
+9536292 Update dependency mypy to v1.19.1
+2ddb590 Replace `Exception` with more specific `FileNotFoundError` (#286)
+e87f2e2 Add locale support for decimal separator in `intword` (#287)
+7175184 Add locale support for decimal separator in intword
+2526999 Update config (#285)
+ba532d9 Replace Exception with more specific FileNotFoundError
+bdc49ea Don't ignore UP038, it's been removed from Ruff
+86f116b Add seven-day cooldown to Renovate
+e3f7116 No need for setup-python with prek-action
+3dca143 `naturaldelta`: round the value to nearest unit that makes sense (#272)
+bac6f26 Apply suggestion from @hugovk
+6ab21b6 Update dependency mkdocstrings to v1 (#281)
+005f36c Update dependency pymdown-extensions to v10.17.2 (#279)
+e76b5e1 Group major and minor updates together
+687f3b1 Update actions/checkout action to v6 (#280)
+161972a Update dependency mkdocstrings to v1
+043c0ff Update actions/checkout action to v6
+cc3a66b Update dependency mypy to v1.19.0 (#278)
+ad02716 Update dependency pymdown-extensions to v10.17.2
+1b54f40 Update dependency mypy to v1.19.0
+906a38c naturaltime rounds to nearest when provided with a float value.
+28d6112 Replace pre-commit with prek (#276)
+7bb758f Add support for Python 3.15 (#275)
+6d89dfa naturaldelta rounds the value to the nearest unit that makes sense
+38c9968 Fix plural form for `intword` and improve performance (#273)
+50a413a Update github-actions (#271)
+fedf432 Add Uzbek language (#264)
+bbc0398 [pre-commit.ci] pre-commit autoupdate (#269)
+c8810e2 Drop support for Python 3.9 (#268)
+c16587b Update github-actions (#267)
+947a6b1 Update dependency mypy to v1.18.2 (#266)
+4190386 Update dependency mkdocstrings to v0.30.1 (#265)
+0e02705 Update config (#262)
+288a7a7 Test free-threaded Python 3.13t and 3.14t (#261)
+0f5d294 Precisedelta rounding (#254)
+58d10b4 Update docs/requirements.txt (#260)
+18105e3 Update dependency mypy to v1.17.1 (#259)
+1227264 [pre-commit.ci] pre-commit autoupdate (#258)
+3f29964 Update dependency pymdown-extensions to v10.16 (#257)
+96ff3a7 Update dependency mypy to v1.16.1 (#256)
+cf0e75b Update dependency mypy to v1.16.0 (#255)
+bb99238 Optimize `naturalsize` algorithm by using `math.log` (#253)
+b818dbf Update dependency pymdown-extensions to v10.15 (#251)
+67cc1ec Update astral-sh/setup-uv action to v6 (#252)
+0ce0c2d Update astral-sh/setup-uv action to v6
+bff02ef Update dependency pymdown-extensions to v10.15
+2968d44 Fix regression in `naturalsize` for float and str (#250)
+a79fb3a 1.0 Byte should be displayed as 1 Byte
+8059ebe [pre-commit.ci] pre-commit autoupdate (#249)
+589536b [pre-commit.ci] pre-commit autoupdate
+f772e59 use proper decimal separator for french
+7c341b9 fix some french translations
+09d081f Update dependency mkdocstrings to v0.29.1 (#246)
+15230fb Update config (#245)
+0802447 Update license file reference from LICENSE to LICENCE in pyproject.toml (#243)
+da7f7f1 Ignore `sys.monitoring` warning for 3.11 and earlier in coverage.py config (#244)
+9528daf Update docstring in naturaldelta (#242)
+87666f2 Update dependency mkdocstrings to v0.28.2 (#241)
+f9dd0a3 Update dependency mkdocstrings to v0.28.2
+c11c08a Fix regression in `naturalsize` for float (#240)
+11e62ee Fix regression in naturalsize for float
+a0602c7 Defer imports for faster overall import time: 5 ms -> 3 ms (#238)
+aaef964 Defer importing datetime to improve startup speed
+a85c171 Defer importing math to improve startup speed
+bad1093 Replace deprecated classifier with licence expression (PEP 639) (#236)
+6427174 Replace deprecated classifier with licence expression (PEP 639)
+4762bdd Add support for Python 3.14 and test PyPy3.11 (#235)
+13f71a3 Defer imports for faster overall import time: 19 ms -> 5 ms (#234)
+ec33490 yamllint
+c7188d3 Add support for Python 3.14 and test PyPy3.11
+147cbbc Defer other imports for faster overall import
+9e0c073 Defer typing import for faster overall import
+b2562da Move mypy dependency to autoupdateable requirements file
+c6455cf Update config (#233)
+f1bdbb6 More testing with uv
+53f0f14 Remove redundant config: attestations is now default
+f4f191c Fix warning[excessive-permissions]: overly broad permissions
+31acb37 Handle en_GB and en_US locale (#230)
+35562f8 Lowercase function name
+afc2a73 Revert NOW fixture and use global NOW
+f7acee4 Remove Windows gettext binary installation
+a72bc55 Move gettext installation to separate PS1 file
+443b382 Add translation compilation for Windows in CI
+5306d9a Refactor test_i18n to use NOW as a fixture
+6fdd7ac Allow i18n.activate(None)
+772dc48 [pre-commit.ci] auto fixes from pre-commit.com hooks
+711df91 Add handling for en_GB and en_US locale
+d38f685 Add == instead of =
+07a0eab Add tests for en languages
+816f336 Add en_GB and en_US
+de8b8a1 Generate translation binaries during release (#232)
+5c79e2f sudo
+355a0e0 apt-get install gettext
+1354f23 Generate translation binaries during release
+724263d Update dependency pymdown-extensions to v10.14.3 (#229)
+89b0f0f Update codecov/codecov-action action to v5 (#228)
+ee1de20 Pin to codecov/codecov-action@v5
+be48cd6 Update dependency pymdown-extensions to v10.14.3
+2c644bb Update codecov/codecov-action action to v5.3.1
+fb61d5a Update pre-commit (#226)
+fd230cf Update dependency pymdown-extensions to v10.13 (#225)
+f7bb2b7 Update codecov/codecov-action action to v5.1.2 (#224)
+972b48c Update dependency pymdown-extensions to v10.13
+2b50a6e Update codecov/codecov-action action to v5.1.2
+db482bb Don't cover `typing.TYPE_CHECKING` (#223)
+88b904e Sentence case heading
+374de43 Add zizmor to pre-commit
+ca5f313 Don't cover typing.TYPE_CHECKING
+767c7cb Fix zizmor findings on CI (#221)
+37971ed Replace pre-commit/action with faster tox-dev/action-pre-commit-uv
+6383064 Fix zizmor findings on CI
+099673e Update codecov/codecov-action action to v5 (#220)
+4f4cbb0 Update codecov/codecov-action action to v5
+a0b1dd0 Update dependency mkdocstrings to v0.27.0 (#219)
+d10b7c6 Update dependency mkdocstrings to v0.27.0
+6a70582 Fix overflow issue in naturalsize with np.int32 input (#218)
+a178851 Fix overflow issue in naturalsize with np.int32 input
+ae62162 Fix pt_BR locale (#216)
+4ce2d45 Fixes pt_BR locale
+80fe633 Update docs/requirements.txt (#215)
+af86bcf Update docs/requirements.txt
+82ca37d Release to PyPI using Trusted Publishing (#213)
+a2dc87e Lint and test with tox-uv (#212)
+073a00b Adjust docs order for lists (#209)
+d7f5dc5 Add natural_list (#110)
+19b43d3 Fix i18n _get_default_locale_path (#204)
+b5f9af5 Apply suggestions from code review
+4e1c96b Update dependency pymdown-extensions to v10.11.2 (#208)
+a88a686 Update dependency pymdown-extensions to v10.11.2
+56b4fa8 Fix rollover from ZB to 1.0 YB (#206)
+be8796c Fix mypy
+922c547 Update docs/requirements.txt (#207)
+3cc3581 Update docs/requirements.txt
+32365a5 Test naturalsize with str
+33119c0 Fix rollover from ZB to 1.0 YB
+f8a74b4 Add failing test case
+72b04d3 Add passing test cases
+f844622 filesize: support the ronna and quetta prefixes (#142)
+0e2cab4 Merge branch 'main' into ronna
+9627694 Fix i18n _get_default_locale_path
+c5dcf10 Drop support for Python 3.8 (#202)
+c313211 Drop support for Python 3.8
+94fc781 Defer `fractions.Fraction` import to save 5ms (#201)
+99c196e Defer fractions.Fraction import
+74dcc60 Speedup x 1.85: Generate `__version__` at build to avoid slow `importlib.metadata` import (#200)
+6fe2efe Generate __version__ at build to avoid slow importlib.metadata import
+e1d862f Move mypy from pre-commit to tox
+a72a36d Add extra linting (#199)
+ad031d6 Update pyproject.toml
+778b7b1 Update pre-commit
+da9500c Update dependency mkdocstrings to v0.26.0 (#198)
+197b010 Update dependency mkdocstrings to v0.26.0
+b294e07 Update dependency mkdocs to v1.6.1 (#197)
+f5ce9da Update dependency mkdocs to v1.6.1
+4da8299 Fix zh_CN/zh_HK translate for 1 year %d (#196)
+6c42f83 Fix zh_CN/zh_HK translate for 1 year %d
+8d571be Update docs/requirements.txt (#194)
+793ca0b Update docs/requirements.txt
+c5f3420 Update French translations for numbers. (#192)
+4673bac Update French translations.
+2a141c7 [pre-commit.ci] pre-commit autoupdate (#190)
+cae4163 Ruff updates
+aa3a94e Configure pyproject-fmt for 3.13 Trove classifier
+03af6b2 [pre-commit.ci] pre-commit autoupdate
+b47d5ee Update dependency mkdocstrings to v0.25.1 (#189)
+2af4eb3 Update dependency mkdocstrings to v0.25.1
+14ff668 Remove shebang from filesize.py (#188)
+4a37bd1 [pre-commit.ci] auto fixes from pre-commit.com hooks
+ae20f3b Remove shebang from filesize.py
+f33d942 Update docs/requirements.txt (#186)
+57ab83b Update docs/requirements.txt
+cb8ee0b [pre-commit.ci] pre-commit autoupdate (#183)
+e87c236 [pre-commit.ci] auto fixes from pre-commit.com hooks
+e23d74d [pre-commit.ci] pre-commit autoupdate
+d932058 Update dependency pymdown-extensions to v10.7.1 (#182)
+26e0daf Update dependency pymdown-extensions to v10.7.1
+ff11540 Fix test failures on systems with 32-bit time_t (#177)
+1e934ea Update github-actions (#179)
+295ab46 Update dependency mkdocstrings to v0.24.1 (#178)
+35f5897 Update dependency mkdocstrings to v0.24.1
+218a86e Fix handling of negative time deltas (#173)
+1399e04 Fix naturaldelta sub second precision (#169)
+c94f951 Fix typo
+ec99f29 Test time deltas as positive and negative
+7941145 Use constant test values
+56ffcc8 Refactor
+b939b2e Call abs on the whole datetime, not just parts
+717ef71 Add test case
+584d470 Set COVERAGE_CORE=sysmon for faster test coverage on 3.12+ (#172)
+2918ca3 Pin codecov/codecov-action to v3.1.5
+bf5e507 Set COVERAGE_CORE=sysmon for faster test coverage on 3.12+
+b1e5d43 Replace deprecated pydocstyle with Ruff and update to Black 2024 style (#170)
+7cfa397 Update Ruff config
+a629386 Upgrade pre-commit and Black
+095981b Replace deprecated pydocstyle with Ruff
+3fbb88c [pre-commit.ci] auto fixes from pre-commit.com hooks
+475c5ea Explicitly don't support special floats
+b60e555 Verify timedelta & float inputs are correct
+872d733 Use float to support sub-second precision
+c8a8d33 Update codecov/codecov-action action to v4 (#168)
+7fc71e8 Update codecov/codecov-action action to v4
+a28cb80 [pre-commit.ci] pre-commit autoupdate (#167)
+3a680bb [pre-commit.ci] pre-commit autoupdate
+1f5fa77 Update actions/setup-python action to v5 (#165)
+c8628fa Renovate: Disable conventional commits (#166)
+be02741 Renovate: Disable conventional commits
+1a1f1c4 chore(deps): update dependency pymdown-extensions to v10.7 (#164)
+f5fa10e chore(deps): update actions/setup-python action to v5
+55476f9 chore(deps): update dependency pymdown-extensions to v10.7
+690bea8 Ignore `DeprecationWarning` caused by dateutil (#163)
+2b37be5 Ignore DeprecationWarning caused by dateutil
+9893395 Reword the French translation of very small amount of time (#162)
+0504f91 Reword the french translation of very small amount of time
+d9f163a Fix Arabic localization (#160)
+43d6dc6 `metric`: Fix precision format (#159)
+e5a3976 metric: fix precision format
+5cb0323 Update docs/requirements.txt (#158)
+c27de14 Update docs/requirements.txt
+35e2d21 Replace Flake8 with Ruff (#157)
+478ac1b Simplify config
+19e32f4 Format with Prettier
+067a70f Replace Flake8 with Ruff
+e0a6aaf Add permissions to workflows
+5034791 Add support for Python 3.13 (#156)
+d796fb0 Add support for Python 3.13
+6aa3670 Add Norwegian localization (#155)
+830e48c Add Norwegian localization
+59de512 Update dependency pymdown-extensions to v10.3.1 (#153)
+e7d15e1 Update dependency pymdown-extensions to v10.3.1
+c62340c Fix DeprecationWarning: Plural value must be an integer, got float (#147)
+fe227a6 Update src/humanize/time.py
+a197516 Update src/humanize/i18n.py
+f5b82f5 Fix DeprecationWarning error
+cde0a3f Fix plural float error
+e7c75ef Add Hebrew localization (#149)
+9de77ed Add Hebrew localization.
+c5f30c6 Require PR label: Update permissions (#151)
+97a5d35 Add Klingon translation (#150)
+ec937c0 Update permissions
+0a1dc7b Add Klingon translation.
+0f76c68 [pre-commit.ci] pre-commit autoupdate (#148)
+872d767 Black mirror
+975963d [pre-commit.ci] pre-commit autoupdate
+d9f6acd Fix args for stricter Google docstring parsing by Griffe (#146)
+d2d0110 Fix: DEPRECATION: mkdocstrings' watch feature is deprecated in favor of MkDocs' watch feature
+53a19af Fix args for stricter Google docstring parsing by Griffe
+5cba5c8 Fix: Doc file 'index.md' contains an unrecognized relative link 'time', it was left as is. Did you mean 'time.md'?
+9a67390 chore(deps): update docs/requirements.txt (#144)
+2aa2894 chore(deps): update actions/checkout action to v4 (#145)
+3914fcd chore(deps): update actions/checkout action to v4
+f932bd1 chore(deps): update docs/requirements.txt
+06da032 chore(deps): update docs/requirements.txt (#143)
+dc439ba chore(deps): update docs/requirements.txt
+0804f7e [pre-commit.ci] auto fixes from pre-commit.com hooks
+497355a filesize: test each prefix
+a0bb67a filesize: more cleanups
+4551ca0 filesize: appease the linter
+77112a4 filesize: add support for the ronna and quetta prefixes
+a1574be Remove useless shebangs (#141)
+e35a529 Remove useless shebangs
+ee08216 [pre-commit.ci] pre-commit autoupdate (#125)
+e21b1cd Update pre-commit
+cf10571 [pre-commit.ci] pre-commit autoupdate
+2643d37 Propose zh_CN translation for "thousand" to be "千" (#127)
+7abebba Move logic to convert aware datetime to naive into function (#123)
+5262409 [pre-commit.ci] auto fixes from pre-commit.com hooks
+e7a21c3 Apply suggestions from code review
+6d474ed Revise Turkish localization (#139)
+f8c144e Docs: fix formatting of return value (#137)
+2635e6e chore(deps): update docs/requirements.txt (#135)
+fb266b6 chore(deps): update docs/requirements.txt
+6ea3ba9 Remove default 'cache-dependency-path: pyproject.toml' (#133)
+1429e0c Remove default 'cache-dependency-path: pyproject.toml'
+4bdae0a Add Hungarian localization (#131)
+c8b5e17 Add hungarian translations
+a8f8119 Update docs link to https://humanize.readthedocs.io (#128)
+35685c1 Update docs link to https://humanize.readthedocs.io
+c6eaf06 Update humanize.po
+72315f6 chore(deps): update mheap/github-action-required-labels action to v5 (#124)
+ee3cd91 chore(deps): update mheap/github-action-required-labels action to v5
+647e731 Fix issue #122
+f425205 Add tests to reproduce #122
+fb3322a Replace pypy3.8 with pypy3.10 (#121)
+317d345 Replace pypy3.8 with pypy3.10
+b86f94a Remove unused MANIFEST.in (#120)
+37315f2 Remove unused MANIFEST.in
+a080ee5 Drop support for EOL Python 3.7 (#118)
+a071260 Merge remote-tracking branch 'upstream/main' into rm-3.7
+dd25b3b Declare support for Python 3.12 (#119)
+8619d27 Declare support for Python 3.12
+bf3fdf9 Use RTD v2 config to require Python newer than default 3.7 in v1
+1f4d52d Drop support for EOL Python 3.7
+039418e chore(deps): update dependency pymdown-extensions to v10 (#117)
+514dfeb chore(deps): update docs/requirements.txt (#116)
+04542e8 chore(deps): update dependency pymdown-extensions to v10
+9278830 chore(deps): update docs/requirements.txt
+a5989e3 Declare support for Python 3.12 (#114)
+43697b6 Declare support for Python 3.12
+e4d22b5 Add Esperanto localization (#113)
+ccd2f78 Fix eo humanize.po encoding type.
+579a050 Adding eo locale.
+7706ceb chore(deps): update mheap/github-action-required-labels action to v4 (#112)
+ff89ae8 chore(deps): update docs/requirements.txt (#111)
+2a660fd chore(deps): update mheap/github-action-required-labels action to v4
+37e7bfe chore(deps): update docs/requirements.txt
+7e20f6e Merge pull request #109 from hugovk/refactor-tests
+63680b5 Refactor out nd_nomonths and nt_nomonths, test production code directly
+0de0fc6 Merge pull request #107 from python-humanize/pre-commit-ci-update-config
+8e2e76c Update pre-commit
+85eda55 Autolabel pre-commit.ci PRs with 'changelog: skip'
+c18c336 [pre-commit.ci] auto fixes from pre-commit.com hooks
+320e0f1 [pre-commit.ci] pre-commit autoupdate
+8e17390 Merge pull request #104 from python-humanize/renovate/docsrequirements.txt
+d0eba09 chore(deps): update dependency pymdown-extensions to v9.10
+75abba2 Merge pull request #100 from tandav/naturaltime-timezone-aware-datetimes
+ed6c3b0 support timezone-aware datetimes in naturaltime #17
+bdc5cb6 Merge pull request #99 from baseplate-admin/fix-bengali-translation
+09e7f01 Update humanize.po
+c15d449 Update humanize.po
+1b67adc Update humanize.po
+4e766b4 Update humanize.po
+a759dd9 Merge pull request #83 from mikelolasagasti/eu
+e9acce9 Merge pull request #79 from hugovk/setuptools-to-hatchling
+c211671 Merge pull request #98 from aborruso/patch-2
+59705e1 Add Italian translation for "thousand" and fix singulars (#97)
+055d8da Added the default Italian thousand and decimal separator
+49fe53a Merge pull request #95 from python-humanize/hugovk-patch-1
+1feba83 Merge pull request #96 from python-humanize/renovate/docsrequirements.txt
+55606e1 chore(deps): update docs/requirements.txt
+a95e666 Fix Italian translation for "%s and %s"
+160ec52 Merge pull request #92 from hugovk/fix-isort-poetry
+7d91eef Bump isort to fix Poetry
+4304f46 Merge pull request #87 from hugovk/fix-intword-thousand-decillion
+83d4d7a Include translations as artifacts
+0792c15 Include .mo files
+01f9eed Replace setuptools with hatchling
+6fde596 Merge pull request #90 from hugovk/setup.cfg-to-pyproject.toml
+635f27a Merge pull request #76 from bbolli/filesize-simplification
+70fc85d Appease mypy --strict
+06145d2 filesize: simplify the logic
+82d680c filesize: add two tests
+5e60d18 Convert setup.cfg to pyproject.toml
+60e3b47 Merge pull request #89 from NavisGames/patch-1
+dfe6681 Run scripts/update-translations.sh
+1848a0d Remove full path from xgettext, msgmerge, msgfmt
+82317ba Add missing keys to extract translatable strings
+1940a4e Update humanize.po
+8f37b1c Merge pull request #80 from hugovk/flake8-errmsg
+8705e29 Fix intword for 1000 decillion
+4569090 Merge pull request #84 from mikelolasagasti/basque
+f59df9d Merge pull request #85 from python-humanize/pre-commit-ci-update-config
+b435c84 [pre-commit.ci] pre-commit autoupdate
+e9d9418 Add Basque translation
+37bb2a8 Merge pull request #81 from python-humanize/renovate/docsrequirements.txt
+de3b3ea chore(deps): update dependency mkdocstrings to v0.19.1
+009d5f4 Merge pull request #82 from python-humanize/renovate/github-actions
+1b9a78a Capitalise name
+e721c65 chore(deps): update mheap/github-action-required-labels action to v3
+deb767e Update name of noop success job
+b79c45e Cosmetic: improve exception traceback readability
+c730de5 Merge pull request #78 from H4ckerxx44/feat/latest_si_prefixes
+53e35a9 test: add test case for Quetta
+af6dad0 test: correct broken test case
+8aa058e fix: add missing test for 10^-50
+b239865 feat: add latest metric prefixes
+79c240d Merge pull request #77 from python-humanize/renovate/docsrequirements.txt
+5112173 Update dependency pymdown-extensions to v9.9
+cbebe3a Merge pull request #75 from python-humanize/all-repos_autofix_add-3.12-dev
+6eb0b81 Test Python 3.12-dev
+00f4fde Merge pull request #74 from python-humanize/renovate/docsrequirements.txt
+4c3a0f2 Update dependency mkdocs to v1.4.2
+a25e35d Merge pull request #73 from python-humanize/renovate/docsrequirements.txt
+5de2650 Update docs/requirements.txt
+3618d32 Merge pull request #72 from hugovk/docs-updates
+eade4ec Group docs updates into a single PR
+9443e4d Merge pull request #69 from zafar-hussain/zh-branch
+7c4409b Test on 3.11 instead of 3.11-dev fixes #67
+ba53432 Merge pull request #63 from The-Debarghya/bug-62-handle-nan
+d906c7d Merge pull request #66 from mariovalney/patch-1
+3de0209 [pre-commit.ci] auto fixes from pre-commit.com hooks
+93f118b Update test_i18n.py
+c843fb6 [pre-commit.ci] auto fixes from pre-commit.com hooks
+e00fb76 Add pt_BR separators
+e64ad9e Simplify
+b72d21c Update number.py
+e7f5c2b Update number.py
+6b33558 Update number.py
+e543798 [pre-commit.ci] auto fixes from pre-commit.com hooks
+b46e0d5 Add tests
+9245532 [pre-commit.ci] auto fixes from pre-commit.com hooks
+05f6c0f Add docstring in number.py
+c0a1106 Update number.py
+31ad331 Merge remote-tracking branch 'origin/main' into bug-62-handle-nan
+017af96 Merge pull request #64 from georgthegreat/patch-1
+d1813ac Update tests/test_time.py
+a2a8f02 [pre-commit.ci] auto fixes from pre-commit.com hooks
+371451a Stabilize test name for tests using FakeDate
+14cbcb1 [pre-commit.ci] auto fixes from pre-commit.com hooks
+f43a915 Update number.py
+3c61efd Update number.py
+c8b859b [pre-commit.ci] auto fixes from pre-commit.com hooks
+f701644 Add tests for inf and nan
+b4dbe70 -inf and +inf
+69dcb60 handle inf
+414fe73 handle NaN and Inf
+6d2dcf6 Bug-Fix: handle NaN
+c35fa9c Merge pull request #61 from python-humanize/pre-commit-ci-update-config
+f4848b8 [pre-commit.ci] pre-commit autoupdate
+82cd4c1 Merge pull request #59 from python-humanize/renovate/pymdown-extensions-9.x
+d67a3b7 Merge pull request #58 from python-humanize/renovate/mkdocs-1.x
+44f9567 Update dependency pymdown-extensions to v9.6
+4042584 Update dependency mkdocs to v1.4.0
+5553ff5 Update FUNDING.yml
+694a2d6 Merge pull request #56 from python-humanize/add-installation-instructions
+c0591ae Add installation instructions
+e0e82da Merge pull request #54 from mjmikulski/pl-short-scale
+a52beed Add author notice
+7b0d9be Fix wrong declinations of googol and a year
+d0dde8f Replace short scale with long scale for Polish
+72d3ef4 Merge pull request #53 from Luflosi/implement-decimal-sep-i18n
+862748a Internationalise the decimal separator in intcomma()
+d8e2739 Merge pull request #52 from Luflosi/fix-intcomma-with-str-and-ndigits
+33005e5 Fix intcomma() failing with a string as input when ndigits is not None
+e0a0ef0 Merge pull request #42 from hugovk/fixes
+afdde01 Merge pull request #49 from Luflosi/intcomma-de_DE
+3d0f527 Internationalise intcomma for de_DE locale
+16e5182 Merge pull request #50 from hugovk/update-precommit
+e4fcb7e Update pre-commit
+14fc392 Merge pull request #47 from liukun/fix-metric
+b1ee687 Fix metric(0) crash.
+289f8ee [pre-commit.ci] auto fixes from pre-commit.com hooks
+840faac Test precisedelta with None to increase coverage
+52499cb Remove unnecessary elif and else after return
+6eca2e3 More descriptive variable name
+387fb7d Don't shadow ordinal function
+b134d01 Remove redundant comparison
+9cb903a Add missing assert to test
+dab62bf Merge pull request #46 from waseigo/el_GR-translation
+01bca3d Greek translation
+bbc18e8 Merge pull request #45 from python-humanize/renovate/mkdocs-1.x
+9756d6b Update dependency mkdocs to v1.3.1
+a7f4928 Merge pull request #44 from kianmeng/fix-markdown-issues-and-typo
+caa11fc Fix markdown issue and typo
+22198b1 Merge pull request #43 from dejurin/main
+fef2fe1 add thousand, fix big numbers
+e705e43 Merge pull request #41 from vishket/update-intword
+4c76d35 refactor
+520aac1 Fix intword for negative numbers
+5dc4b82 Merge pull request #40 from python-humanize/pre-commit-ci-update-config
+c934f70 [pre-commit.ci] pre-commit autoupdate
+45e5dc7 Merge pull request #36 from python-humanize/renovate/pin-dependencies
+21cb4a0 Fix filename
+1c6269b Pin dependencies
+efcbaf6 Merge pull request #37 from python-humanize/renovate/github-actions
+78e2e1e actions/setup-python@v4 requires python-version
+d9d7c99 Update github-actions
+08797c1 Merge pull request #35 from python-humanize/renovate/configure
+44ccdf5 Replace Dependabot with Renovate
+1ecba15 Renovate: add labels, schedule, group updates
+8115c35 Add renovate.json
+90b3a01 Update 'twine upload' command
+bc23540 Merge pull request #31 from nuztalgia/naturaltime-timedelta
+cecce62 naturaltime can also accept a timedelta
+c692722 Merge pull request #29 from hugovk/fix-types
+7cc0245 naturadelta and naturaltime can also accept a float
+b1f8793 Do not shadow 'bytes' builtin
+3ddae94 Merge pull request #27 from hugovk/rename-ar_SA-to-ar
+f7d4130 Rename Arabic locale from ar_SA to ar to enable fallbacks
+6871118 Merge pull request #23 from carterbox/intcomma-translation
+e34f1cc [pre-commit.ci] auto fixes from pre-commit.com hooks
+cfdfb81 TST: Add translation test for naturaldelta
+0e6ef5a Merge pull request #26 from hugovk/fix-intcomma-ndigits-0
+03863fe Fix intcomma with ndigits=0
+6c1d0c7 BUG: Use %d for year translations convert to string for intcomma after
+29d37fb Merge pull request #22 from bwoodsend/metric
+19726a0 Add humanize.metric() for converting big/small numbers to SI units.
+43ebe21 Fix scientific() on small positive numbers.
+7688f20 Merge pull request #15 from hugovk/typing
+f550e98 Fix GHA caching
+5641b0e Fix WARNING  -  griffe: humanize/time.py:104: Parameter 'when' does not appear in the function signature
+dfc69cb Use the new experimental handler instead of the legacy one to fix typing bug
+54af2f9 Replace 'int | float' with 'float'
+c86b138 Replace deprecated typing.Iterable with collections.abc.Iterable
+0a86628 Silence PyCharm more generically
+410b51d Merge pull request #16 from mgorny/wheel-dep
+ab5bfe5 Remove redundant `wheel` dependency from `pyproject.toml`
+e8f0e85 Add type hints
+a4cacf0 Move final return out of else
+4de3e74 Autotyping: add an annotation to any parameter for which the default is a literal int, float, str object
+7971aa6 Autotyping: add a : bool annotation to any function parameter with a default of True or False
+a6699f5 Autotyping: add -> None return type to functions without any return, yield, or raise in their body
+9b83619 Typing: ignore second import
+0c177f7 Merge pull request #13 from hugovk/add-3.11
+4faef03 Support Python 3.11
+52b0aab Merge pull request #11 from SmartManoj/patch-1
+85705fc Removed VERSION from __all__
+23981ca Merge pull request #10 from python-humanize/require-pr-label
+76a8fef GHA: add workflow to require changelog label
+1494258 Merge pull request #8 from python-humanize/dependabot/github_actions/actions/checkout-3
+ee9a162 Bump actions/checkout from 2 to 3
+849a696 Merge pull request #7 from python-humanize/dependabot/github_actions/actions/setup-python-3
+2b64efb Merge pull request #6 from python-humanize/dependabot/github_actions/codecov/codecov-action-3
+d490151 Merge pull request #9 from python-humanize/update-labels
+513adb6 Add 'dependencies' and 'release' labels
+3a0cb27 Bump actions/setup-python from 2 to 3
+a598dc8 Bump codecov/codecov-action from 2 to 3
+d3759d5 Merge pull request #4 from python-humanize/add-dependabot
+7c5f25e Add dependabot
+67e6386 Merge pull request #5 from python-humanize/prep-automerge
+41bafd4 Create success job for automerge
+368fd4f Merge pull request #2 from python-humanize/update-links
+4c3543b Rename master to main
+59dc259 Update repo links
+0d1aae6 Add Arabic language (#256)
+94b3332 Update Black to fix Click (#257)
+fb06292 Docs: add dark mode toggle and default to system preference (#255)
+e4681fa Documentation improvements (#254)
+d05cf47 Add --pre to TestPyPI install
+a1514eb Merge pull request #239 from hugovk/rm-3.6
+48506d4 pre-commit autoupdate
+8f2c855 Remove unused import
+04bf887 Drop support for Python 3.6
+0f2ff42 Use actions/setup-python's pip cache and update other CI config
+464de59 Merge pull request #253 from hugovk/rm-VERSION
+66b8a63 Merge pull request #250 from carterbox/no-overflow-naturaldelta
+e89c8c8 Merge pull request #241 from samueljsb/remove-deprecated-private-function-aliases
+ffe4bcf Remove deprecated VERSION, use __version__ instead
+eb3e253 Merge branch 'master' into no-overflow-naturaldelta
+79a4d48 Merge remote-tracking branch 'upstream/master' into remove-deprecated-private-function-aliases
+309e7fd Merge pull request #252 from hugovk/dont-deprecate-Unit
+1bedec1 Don't deprecate Unit
+35201aa Strict twine check
+3b40d5f API: Remove `when` parameter from naturaldelta()
+818fd1d TST: Add test for largest possible timedelta
+c7ce67e TST: Remove tests of naturaldelta when param
+f702c1c Merge pull request #248 from carterbox/deprecate-naturaldelta-when
+ec49a2d DOC: Remove sphinx directives
+1f19fea Use fixed-width text for all code in warning message
+138b092 Use correct deprecation version for naturaldelta(..., when)
+bbdd173 DOC: Deprecate naturaldelta(when)
+49f2cd1 Merge pull request #246 from carterbox/intcomma-years
+96b44e6 TST: Add test for comma when years are more than 1000
+d1faf1c NEW: Use humanize.intcomma to format years in time module
+429e3d8 Merge pull request #243 from hugovk/temp-rm-warning
+b7c7952 Temporarily comment out to avoid warning during 'import humanize'
+79b5957 Remove deprecated functions from the `i18n` module
+a8de701 Remove deprecated functions and enum from the `time` module
+ab605ba Merge pull request #234 from samueljsb/deprecate-private-functions
+f9fa838 Merge pull request #240 from hugovk/deprecate-VERSION
+2fdcdb3 Make functions private and deprecate public aliases in i18n module
+2482af7 Make functions private and deprecate public aliases in time module
+5aba062 Update example path
+710ca33 Colour tox pytest output
+f23b7ca Hyphenate
+f9d25e8 No use executing tests directly: use pytest
+c546848 Reinstate VERSION and deprecate
+374f14e add da_DK language (#238)
+380ee03 Merge pull request #236 from hugovk/fix-pypy
+623756c Specify pypy-3.8 on GHA
+8e5a5bc Merge pull request #235 from dejurin/master
+f356d7e Include number placeholder
+75f1c15 Corrected the error а -> и
+6c32a71 uk update / додано українську мову
+21e8763 fix and add russian words
+e926626 Merge pull request #182 from kpostekk/patch-1
+551a7af Add missing strings
+cef8d6e Merge pull request #233 from edwardmfho/zh-HK-locale
+db5d51f Sort and fix lint
+06e467c Amending missing %d string
+3618750 translated from simplified chinese into traditional chinese
+2ecd03b initial commit based on zh-CN
+77a1897 Merge pull request #232 from arthurzam/deps-setuptools
+4202e87 remove setuptools install requires
+68288d6 Merge pull request #231 from hugovk/update-release-checklist
+7a84218 Update release checklist to use python-build
+73724c1 Merge pull request #230 from kishan3/patch-1
+a83b85c Merge pull request #227 from akayunov/bugfix/decrease-memory-consuption
+d88d104 Update versions of repos in pre-commit-config.yaml file.
+6e0e9f1 #use setup.cfg instead of setup.py for dependencies
+096b779 Remove a max-py-version line as per suggesion
+9ec7c55 # add backport requirements for <3.8
+ec10eb1 # use backport of importlib.metadata for <3.8
+77ea680 Merge pull request #229 from satanb4/master
+bc400cc Update github CI test with python 3.10 for new release
+cdf0328 #decrease memory consumption, use importlib.metadata to get package version instead of pkg_resources.get_dictribution
+62e9915 Merge pull request #223 from hugovk/add-3.10
+d7fca7b Add support for Python 3.10
+d4c3d86 Merge pull request #222 from pfw/naturaldelta-type-in-comment-incorrect
+927704b Incorrect type in comment for 'when'
+441fa84 Add Bengali
+9e7829d Merge pull request #221 from wasi-master/master
+e2f8ad8 Fix Plural-Forms
+ceab25f Fix Project-Id-Version
+85ec90d Update src/humanize/locale/bn_BD/LC_MESSAGES/humanize.po
+fcb8e3b Add bengali langauage
+9d00916 Merge pull request #219 from Craphting/patch-1
+63c6f63 fix(ko_KR): wrong translations
+d593095 Merge pull request #217 from kess/master
+342c0ec add Swedish translation
+aa0dd3d Merge pull request #215 from hungneox/update-vietnamese-translation
+c7428bf Move vi_VI to vi_VN and update some translation
+50df672 Release Drafter: don't add 'Changes' header, we have categories
+86d5167 Merge pull request #214 from dkrat7/dkrat7-sl_SI_locale
+63f571a Update readme.MD
+1cb790e add sl_SI locale
+e2ac210 Merge pull request #212 from jmoiron/update-release-checklist
+e211ab5 Update release checklist so translation binaries aren't forgotten
+17f8dfc Merge pull request #210 from farahmand-m/persian_translation
+28f053a Updated the translation file for "fa_IR".
+4bef4f2 Merge pull request #207 from mondeja/fix-203
+b86bfda Merge pull request #208 from WhyNotHugo/typing
+05a0c58 Add type hints for all exposed natural* functions
+99b68f6 Merge pull request #206 from mondeja/es_ES-and
+3c30cf5 Add gender support for ordinals
+e2e90ee Add es_ES '%s and %s' translation
+b6b0ea5 Merge pull request #202 from mondeja/fix-193
+9c50eb2 Add tests for intword pluralization
+4a79544 Unfuzzy ca_ES translations
+eaaf310 Add pluralization for intword
+177e2cc Merge pull request #201 from hugovk/update-translations
+e115eeb Update FI
+b749d1d Update translation .po files with 'thousand'
+bde5999 Merge pull request #200 from gliptak/thousand1
+4b13733 Add thousand testcases
+fb2daf3 Merge pull request #199 from hugovk/generate-translation-binaries
+e40953a Add intword processing for thousands
+a759892 Generate translation binaries during test, release, but not when adding new locales
+ea74be6 Generate translation binaries during test, release, but not when adding new locales
+185ce03 Include generated .mo files in dist files
+9c28cb7 Remove generated translation binaries from repo
+98fafaf Merge pull request #197 from jordimas/master
+a68b67b Add CCatalan binary translation
+514d817 Merge pull request #196 from hugovk/config-update
+d8f70bb Update/simplify config
+6a47269 Fix docstring formatting
+23907cd Add documentation and release notes to project_urls
+0ab8e76 Merge pull request #195 from hugovk/fix-3.10
+d2d06f3 Fix doctests for Python 3.10
+332a492 Update pre-commit
+fdef1cb Merge pull request #192 from jordimas/master
+3dd9593 Add Catalan translation
+77d083f Merge pull request #188 from rjgpacheco/feat/format_clamped
+eb18683 Adds humanize.number.clamp
+a0f03c1 README: Move API reference up
+97fc008 Merge pull request #183 from hugovk/i18n-intcomma
+89b73e0 Merge pull request #185 from jmoiron/revert-174-toxless-pypy3
+9b5fa9d Revert "GHA: Temporarily toxlessly test PyPy"
+6ca44f7 Fix tox.ini break by tox-ini-fmt
+5195e30 Update pre-commit and isort
+cb0ac59 Internationalise intcomma
+0cbd1ab Merge pull request #181 from mildblimp/fix_dutch_hours_translation
+794a1eb Fix grammar mistake in the Dutch translations
+36bc853 Merge pull request #178 from graingert/apply-setup-py-upgrade
+55b5c18 apply pre-commit autoupdate
+3b8505d add and apply setup-cfg-fmt
+c24f3e3 Merge pull request #179 from hugovk/rm-travis
+93119f2 Test 3.10-dev on all OS on GHA
+6d1e989 Remove Travis CI
+b2785e9 setuptools_scm no-longer required at setup time
+d97c61c move setuptools_scm config to pyproject.toml
+1287176 apply setup-py-upgrade
+184269e Merge pull request #176 from jaimcamp/readd-travis-39
+2bf7f5b Revert "Revert support for 3.9 in travis.yml"
+aec9dc2 Merge pull request #174 from hugovk/toxless-pypy3
+eaaa1e2 Temporarily toxlessly test PyPy
+2d4143e Add version resolver to Release Drafter
+c3152b6 Merge pull request #171 from jaimcamp/add-python-39
+518bae3 Add hacktoberfest-accepted label
+b0fe8eb Revert support for 3.9 in travis.yml
+b03cd63 Add initial support py3.9
+809e66b Merge pull request #170 from eldipa/Issue-159-Represent-as-Zero-a-Too-Small-Value
+62706fd Represent with a zero if the delta is too small
+9d9de69 Merge pull request #168 from carlpatt/tests
+8819ece testing/docs: fixed whitespace issues in docstrings
+d30c2b6 Merge pull request #144 from phijor/master
+b37dc30 Use conventional `import datetime as dt` in docstring
+ddb3bac testing/docs: add a section to "tox.ini" that includes doctests in testing               add doctests to some modules
+3993a24 Add Hacktoberfest label
+3c800b0 Allow custom reference time in naturaldelta and naturaltime
+22afe14 Use black==20.8b1
+55b3e1c Merge pull request #165 from adierebel/master
+0b80ce0 fix some translation for id_ID
+90f5b21 Merge pull request #163 from hugovk/i18n-and
+6bf67c7 Update Portuguese translations
+af178e4 Update translations
+8a82b8e Internationalise a previously hardcoded 'and'
+eb9a945 Merge pull request #158 from mgorny/setuptools-dep
+a3e0fd8 Add explicit setuptools dependency for pkg_resources
+345f58b Merge pull request #153 from hugovk/update-docs
+aca3e04 Switch from flaky codecov-bash to codecov-action
+e2b217f Add some missing returns/raises
+307c048 Fix 'pydocstyle --convention google' warnings
+97cc696 Link RTD's API reference and README's usage
+f38a657 Update README following PR 142
+0397654 Merge pull request #142 from hugovk/update-minimum_unit-handling
+4d52d00 Update docstrings
+1f3663e Upgrade unit for naturaldelta and naturaltime when minimum_unit is set
+c6f301f Add more cases to show naturaldelta and naturaltime behaviour with minimum_unit
+ed61852 Sort tests, larger time units first
+f09cd62 Merge pull request #151 from hugovk/rm-3.5
+ad74c4f Fix badge link
+aea4db7 Update pre-commit
+bc7a6e3 Use underscores to separate thousands in large numbers
+e103e4e Change some formatters to f-strings
+82162ee Drop support for Python 3.5
+cca5a74 Merge pull request #146 from mondeja/i18n-dlp
+7de59b6 Make 'get_default_locale_path' function private.
+aba0ea6 Split new i18n tests into separate functions.
+6def8ce Return None explicitly.
+3137dac Fix Read the Docs build
+30fa839 Merge pull request #148 from hugovk/rtd
+5bc41e1 Add config for Read the Docs
+5df1fc1 Merge pull request #147 from hugovk/update-docs
+52538c1 Docs deps are defined in tox.ini
+cb975f4 Build docs with tox and on GHA
+82f687b Combine both caches into a single one with actions/cache@v2
+bd14751 Create docs using MKDocs and mkdocstrings
+e73712a Update docstrings
+2d891b8 Fix not defined error.
+16f1b65 Improve default locale path discovering.
+15ecb0a Merge pull request #137 from eldipa/Format-Timedelta
+dc532d6 Remove unused home-made assertRaises
+693176b Add missing import in the readme
+1cf8cf7 Replace home-made assertRaises with pytest.raises
+95879a7 Fix typos
+b48a645 Add tests to cover some negative paths
+cff4f1c Fix typos
+56a0643 Merge pull request #140 from hugovk/add-contributing
+3e6af40 Merge pull request #141 from tuxlabore/patch-1
+dd4ea83 Added Ukrainian language to list in README.md
+b55c754 Add documentation label
+91fade3 Add contributing guide
+6277ec0 Add some unit tests for precisedelta
+18bcfaf Add a some examples for precisedelta in the README
+59c4f47 Add comment about lost precision.
+40f00a5 Merge pull request #138 from rjgpacheco/add-pt_pt
+a01722f Added locale files for pt_PT and updated README
+026fc75 Added locale files for pt_PT and updated README
+f83ee16 Represent timedelta in a human but precise way
+b39dcc9 Helper funcs for managing time units
+e1f185a Allow only subset of units for naturaldelta
+8c17ed8 Make time Unit complete and ordenable
+976ad4a Merge pull request #132 from eldipa/Fix81-Use-Resource-Instead-File
+1e4b885 Merge pull request #1 from hugovk/fix-81
+16fa071 Add Tidelift badge
+64a467d Merge pull request #136 from hugovk/update-readme
+8ec52b1 pre-commit autoupdate, show diff on failure, and force colour on GHA
+47ef04d Update expected exception when translation not found
+84457d9 Fix Black, rewrap and capitalise
+24e4059 Merge pull request #135 from webkaiyo/master
+6b1c506 Fix incorrect portuguese spelling
+50dc5d7 Merge pull request #134 from hugovk/fix-fractional-0.333
+b6040db README: Add quotes aroud output strings
+ac4d3c4 Add README examples as tests, and fix 0.333 output
+c8af6a1 Merge pull request #131 from hugovk/gha-updates
+11fb455 Explicit error if _DEFAULT_LOCALE_PATH is None
+e522a8b Test on Python 3.10-dev
+75196ee Test on Python 3.10-dev and simplify pip cache
+dd3651f pre-commit autoupdate
+7658248 Simplify lint config
+9aa0d4f Add Polish and update instructions
+1f0378e Merge pull request #129 from parasit/polish_locale
+3c60ec2 Polish (pl_PL) locales added
+10ad7b8 Add Spanish
+5f100a9 Merge pull request #128 from mondeja/master
+58a4f87 Merge pull request #127 from hugovk/add-metadata
+d77875c Added Spanish (Spain) locale.
+7a47485 Update link
+c174846 Add project_urls metadata
+77c702f Add Tidelift metadata files
+ce352e4 Merge pull request #126 from hugovk/update-translations
+e1e10f4 Update translations
+e811ab1 Add Ukrainian .mo
+4bf78af Add script to update translation files
+23b64f5 Merge pull request #125 from tuxlabore/patch-1
+521aaf4 Create humanize.po
+16c3aaa Update release checklist
+4185315 Merge pull request #123 from hugovk/118-add-ndigits-to-intcomma
+7b78c0b Merge branch 'master' into 118-add-ndigits-to-intcomma
+77d943a Merge pull request #124 from hugovk/gha-3.9-dev
+4f1c04a Retry curl Codecov script, it exits with '28 Operation timeout' ~10% of the time
+480b022 Exclude PyPy3 on Windows
+acf0d61 GHA: Test on PyPy3
+1944341 Retry curl Codecov script, it exits with '28 Operation timeout' ~20% of the time
+ab83065 Test on Python 3.9-dev
+c49cf42 Refactor to single test method
+f14d5c1 Add ndigits option to intcomma
+c18f013 Use v2 of actions/checkout
+705ff99 Merge pull request #122 from hugovk/79-negative-filesize
+1f43d30 Merge pull request #121 from hugovk/72-fix-apnumber-zero
+8c56ba7 Update docstring
+db96782 Show more than bytes for negative file sizes
+a2a8d83 Update docstring
+3c13dc0 Updates
+2f179b6 Fix: AP style for 0 is 'zero'
+aaca29f Merge pull request #120 from hugovk/update-repo-things
+7d0ec60 Add release checklist
+4059728 Add issue and PR templates
+0d42cb1 Alphabetise keys for consistency with exporter
+c2be521 Merge pull request #117 from hugovk/gha-codecov
+86447e1 Merge pull request #113 from hugovk/Jasarin-V-patch-1
+3d4bd22 GHA: Name coverage builds better than '49998760'
+4ee97a6 Create coverage XML output for GHA
+9413f83 bash it
+d15ba36 Windows compatibility
+f0e3b4c Codecov now supports tokenless upload for GHA
+b28d9ad Merge pull request #107 from hugovk/26-disambiguate-naturaldate-returns
+002d531 Merge pull request #115 from hugovk/dont-draft-releases-in-forks
+21ae852 Don't draft releases in forks
+c5fb668 Merge pull request #114 from hugovk/dont-draft-releases-in-forks
+bd9cdba pre-commit autoupdate
+6193edc Don't draft releases in forks
+e523af6 Merge pull request #110 from hugovk/add-scientific
+18d25d7 Refactor to test via top-level humanize API
+77099d0 Document in README
+a11f2d0 Expose via API
+dae4f1f Update docstring and format with Black
+7b424e9 Add tests for fix
+818c9b3 fixed intword returning 1000.0 million instead of 1.0 billion
+d113aef Merge pull request #112 from hugovk/no-repeat
+779d1e4 No need to repeat 'changelog' in the name and description
+fecdb26 Merge pull request #111 from hugovk/update-release-stuff
+72690d7 GHA: Use Release Drafter and Label Syncer instead of actions/create-release
+5dfd2b0 Add scientific notation to string support
+6543192 Merge pull request #109 from hugovk/refactor-tests
+a6c6e28 Convert remaining tests to use pytest
+1afc39e naturaldate now appends a year when ±5 months
+22a0a13 Merge pull request #108 from hugovk/refactor-tests
+8912922 Ignore file from running: ptw --runner "pytest --testmon --cov humanize --cov tests"
+6d00746 Refactor _format tests into main set using * operator
+ac7a313 Convert test_filesize.py to use pytest
+9d5ab99 Convert test_number.py to use pytest
+92ceb51 Add unit tests for naturaldate's current behaviour with ±12 months
+f9cbc56 Convert test_naturalday to use pytest.mark.parametrize
+cdf64b9 Convert test_naturaldate to use pytest.mark.parametrize
+22e1b1d Merge pull request #106 from jmoiron/revert-103-fix-3.9-dev
+6b87d9d Revert "Allow 3.9-dev to fail"
+f19fc4e Merge pull request #104 from hugovk/75-support-milli-microseconds
+0acf89e Update year
+3605332 Add micro- and millisecond level to naturaldelta and naturaltime
+d64655a Merge pull request #103 from hugovk/fix-3.9-dev
+bc15cc2 Allow 3.9-dev to fail
+f88f5f5 Merge pull request #102 from hugovk/rm-2
+7da87bb Fix typo
+de9221d Use GNU pgettext function in Python 3.8+
+2d8ddb4 Add i18n test for humanize.ordinal
+bc5b4dc Import datetime as dt to disambiguate https://adamj.eu/tech/2019/09/12/how-i-import-pythons-datetime-module/
+e6905d7 Fix some code inspections
+cac0d3d Run slower PyPy first to make full use of parallel builds to speed up CI
+c0c436c Drop support for EOL Python 2
+c778c36 Upgrade Python syntax with pyupgrade --py3-plus
+e13a656 Drop support for EOL Python 2
+ea34b99 Drop support for EOL Python 2
+9c5646d Merge pull request #97 from hugovk/create-release-from-tag
+b5254d2 Merge pull request #99 from hugovk/add-japanese
+eb3f255 Fill in missing 'Language:' for other languages and recompile .mo files
+966553f More compact *.po
+a1ed9be Add Japanese translation
+c363cbb Merge pull request #100 from hugovk/mv-fa_IR
+4aef4a0 Fix lint
+edf264a Move fa_IR translations to correct location
+2341085 Merge pull request #98 from hugovk/fix-lint
+4d6c4d0 Fix lint
+87b25ab Merge pull request #44 from eteamin/master
+6502f92 Add Persian to the list
+bc424fc Replace German with msgstr[0] string
+3076faa Merge branch 'master' into master
+435ac67 Only release for x.y.z tags
+0e03cbf Add GitHub Action to create a release from a tag
+bc97a52 Merge pull request #96 from Chinacolt/turkish-translation-fix
+0d12d7c Turkish:some translation problems and typos are fixed
+b847d7e Merge pull request #95 from hugovk/update-setup
+08c78a6 Remove unused/unhosted boilerplate docs
+594b501 Use setuptools_scm to simplify versioning during release
+faca654 Add and update
+3de4db0 Rearrange params, no changes
+dba184d Merge pull request #94 from hugovk/lint
+955a88a Lint with tox on GitHub Actions
+6c8949c Lint with pre-commit
+c2c1417 Add test for untested code uncovered by Black
+b44d897 Fix Flake8
+59b0013 Sort imports with isort
+5850014 Format with Black
+f43b738 Merge pull request #93 from hugovk/update-readme
+ed5a887 Add README.md
+4fff505 Use io.open for 3.5 on all OS, and all Python on Windows
+9979a11 Update locales
+ed20b24 Update Markdown formatting
+cbd17d4 Update badges
+70a584b Convert RST to MD
+1fef7e6 Merge pull request #92 from hugovk/mv-to-src
+d5da030 Move installable code to src/
+91dfb6a Update Python versions in tox and remove ignored downloadcache
+af3189a Merge pull request #91 from hugovk/add-__version__
+4b1a07b Merge pull request #71 from sunliwen/add-huge-number-cn
+14fa0df Merge pull request #45 from evandroflores/master
+7ff298b Merge pull request #53 from adierebel/master
+d98db7e Merge pull request #56 from greatbn/master
+0b3fa20 Merge pull request #47 from Chinacolt/master
+22c51e0 Merge pull request #69 from derfel/italian-translation
+d747389 Merge branch 'master' into add-__version__
+cb77183 Merge pull request #89 from hugovk/improve-test-coverage
+dde4ec3 Test i18n.activate and deactivate
+44247bd Refactor, format with 'black -S'
+e5331a6 Use freezegun to test with static dates
+533f69d Test non-dates with time.naturaldate
+f4d9e63 Merge pull request #90 from hugovk/fix-invalid-date-format-in-test
+3cd6bf4 Merge pull request #88 from hugovk/pytest-cov
+92969bc Fix invalid date format string in test input
+515fab8 Use hardcoded string in expected to reveal bug in input
+2072611 Merge branch 'master' into pytest-cov
+992434f Merge pull request #86 from hugovk/pytest
+50abd12 Replace deprecated 'python setup.py test' with pytest
+2794f71 Format with Black and sort
+4f886be Merge pull request #84 from hugovk/update-versions
+fc2d03b Add common __version__, same as VERSION
+9f8f1f6 Merge branch 'master' into update-versions
+e14feee Merge pull request #31 from meejah/master
+6b106a2 Merge pull request #49 from scop/py36esc
+5f2d802 Merge pull request #70 from derfel/french-long-scale
+c5bb322 Merge pull request #50 from scop/spelling
+6161f09 Merge pull request #51 from scop/py3
+c9b0a96 Merge pull request #52 from scop/finnish
+c57a811 Merge pull request #34 from EdwardBetts/patch-1
+39b9cf6 Merge branch 'master' into french-long-scale
+0c1960a Merge branch 'master' into spelling
+8d39c25 Merge branch 'master' into py3
+b1b2e5b Merge branch 'master' into finnish
+9f19866 Merge pull request #78 from kmosiejczuk/mock-fix
+d29a338 Merge branch 'master' into mock-fix
+529b5ec Merge pull request #87 from hugovk/add-gha
+9710974 Replace removed 3.3 with 3.8
+937b30a Replace removed 3.3 with 3.8
+7c9e2a6 Test with coverage and send to Codecov
+fe7b570 Test Linux, macOS and Windows on GitHub Actions
+63d3d83 Replace deprecated 'python setup.py test' with pytest
+71d0862 Update Trove classifiers to match tested versions
+a6d89d6 Test on newer Python versions and cache pip
+9fe089a Use built-in mock from unittest when available (Python 3.4+)
+a43c266 Add mo for zh_CN
+05cc05d add huge number translation in zh_CN
+b0afc5f French people use long scale naming system
+526baa7 Add italian translation
+5645941 Mod: Change time
+429a7c5 ADD: Support Vietnamese
+54502fc Add bahasa indonesia translation
+53a9a08 Add Finnish translation
+9fed723 Make examples Python 3 compatible
+3299e2e Spelling fix
+d4f7f99 Python 3.6 invalid escape sequence deprecation fixes
+86e6f22 Merged turkish-translation into master
+2783e89 Turkish translation
+8e5580f Fixing pt_BR typos
+bec3354 fixed 0th
+019fdcd added fa_IR to locales
+32c469b Merge pull request #32 from jose1711/master
+fc4a230 Merge pull request #40 from AZLisme/master
+292a38a Merge pull request #37 from magnunleno/improvements/add_pt_br_translations
+b546dfa Merge pull request #42 from cklein/master
+635e858 Added translation for German (Germany)
+fe60df3 add zh_CN chinese locale
+6f472ba Adds pt_BR translations
+808bb83 Include tests in release source tarball
+4d89cf2 fixed command syntax
+5596e93 added Slovak translation
+387d2b3 make VERSION match reality
+b925b0c Merge pull request #28 from martinvw/master
+11efa6b Merge pull request #29 from JocelynDelalande/patch-1
+96d1a95 add a timedelta humanization example in readme
+9b75145 Fixed the header of translation file to remove references to the french copy
+94f556c Added translation for Dutch
+a34c4e8 version bump for pypi release (#14)
+85858e2 Merge pull request #21 from sebleblanc/naturaltime-nomonths
+17f0780 Fixed naturaltime ignoring the months parameter + added test cases
+1795b49 attempt for #14
+b8c14c9 Merge pull request #17 from seriyps/pgettext-ordinal
+89ea236 Fix for alternative 'if' branch
+d36aced Make `i18n.activate` idempotent call.
+9c7ca2f Use pgettext to translate number.ordinal
+8d13c08 Merge pull request #15 from othrayte/master
+2b89551 fix a typo in the tests; they failed only when run in march due to an error in a code path testing natural times for dates from a different month, and the default test was for march
+3889bf5 Use io.open() in setup.py as open() from py2.7 doesn't support the encoding parameter.
+62361ba Fix setup issue on windows with py3.3 where wrong file encoding was used.
+c27dbd8 Merge pull request #13 from joemaller/format_naturalsize
+6fe88de Added format parameter to naturalsize
+7b58ebb Merge pull request #12 from lifthrasiir/from-humanize-import-star
+fb2e517 added naturaldelta to humanize.time.__all__
+ec3a731 version bump
+56274b6 update readme, change ko_KR po headers to reflect author
+1bf3f4c add humanize.humandate which overflows to include the year on dates 365+ days in the past, unlike humanize.humanday which always shows the month+day (fixes #2)
+a09068a Merge pull request #11 from youngrok/master
+d087b6b korean translation
+9e7b471 Add the fr_FR translations. Incomplete regarding the numbers, because US/FR don't use the same scales, I have to think about how to do this properly. But the translation as it is, is completely usable.
+8f2b17d Update README.rst
+8c796b6 version bump for new localization & python3 support
+5da6de3 Update README.rst
+aaab196 Merge pull request #8 from seriyps/master
+7cf5154 Add gettext support and translations to 'number' module
+ae62af9 Fix distribution.  * translations moved inside 'humanize' dir  * locales added to MANIFEST
+b8d9f62 Fix python3 local import
+b0b33f2 Added API for switch locales; ru_RU locale updated
+4bfdeff Initial gettext support; Russian translation.
+1bdf370 Merge pull request #7 from lukaszb/python3
+7036d21 Made Python 3 compat
+cc46981 Updated travis config
+4ea839d Added travis config
+2768d4b Added initial tox config
+cd00a15 version bump for pypi
+b80c81e digestable -> fractional, tests for py 2.x
+9c9d1ed Merge pull request #5 from chewxy/master
+1ae1da3 Added to readme
+1133637 Added number.digestable() and test case. Also updated __init__.py and linted number.py so that it fits with PEP8
+7ca03c4 100% test coverage, fix a few bugs with humanize.time.naturaltime, added a humanize.time.naturaldelta which returns strings like "a day" or "1 year, 3 months" without any tense (ago/from now), version bump
+89019ff fix setup for proper trove classifiers
+41f5ed6 fix a bug with 3600 seconds not working, add usage to readme
+b95a05e filesize from jinja2 (newly fixed version since the old one is apparently hopelessly broken) now added to filesize as "naturalsize" to be consistent with naturaltime and naturalday
+66c2dd1 time & number tests passing
+0cf1199 move ordinal to humanize.number, incorperate django's testing suite, add an optional format kwarg to intword
+4e0a619 add ordinal and test cases, basic layout for humanize will probably follow from this
+4267a54 initial commit, setuptools & sphinx doc layout, no real code

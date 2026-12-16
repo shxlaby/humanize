@@ -1,0 +1,90 @@
+.pkg: _optional_hooks> python /home/ubuntu/softwaremaintenance/humanize/.venv/lib/python3.12/site-packages/pyproject_api/_backend.py True hatchling.build
+.pkg: get_requires_for_build_editable> python /home/ubuntu/softwaremaintenance/humanize/.venv/lib/python3.12/site-packages/pyproject_api/_backend.py True hatchling.build
+.pkg: build_editable> python /home/ubuntu/softwaremaintenance/humanize/.venv/lib/python3.12/site-packages/pyproject_api/_backend.py True hatchling.build
+py: install_package> python -I -m pip install --force-reinstall --no-deps /home/ubuntu/softwaremaintenance/humanize/.tox/.tmp/package/16/humanize-4.17.1.dev19-py3-none-any.whl
+py: commands_pre[0]> pybabel --quiet compile --directory src/humanize/locale --domain humanize
+py: commands[0]> .tox/py/bin/python -m pytest --cov humanize --cov tests --cov-report html --cov-report term --cov-report xml
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0
+codspeed: 5.1.0 (disabled, mode: walltime, callgraph: enabled, timer_resolution: 1.0ns)
+cachedir: .tox/py/.pytest_cache
+benchmark: 5.3.1 (defaults: timer=time.perf_counter disable_gc=False min_rounds=5 min_time=0.000005 max_time=1.0 calibration_precision=10 warmup=False warmup_iterations=100000)
+rootdir: /home/ubuntu/softwaremaintenance/humanize
+configfile: pyproject.toml
+testpaths: src, tests
+plugins: cov-7.1.0, benchmark-5.3.1, codspeed-5.1.0
+collected 912 items
+
+src/humanize/filesize.py .                                               [  0%]
+src/humanize/lists.py .                                                  [  0%]
+src/humanize/number.py ........                                          [  1%]
+src/humanize/time.py .....                                               [  1%]
+tests/test_benchmarks.py ...............                                 [  3%]
+tests/test_filesize.py ................................................. [  8%]
+.............................                                            [ 11%]
+tests/test_i18n.py ss................................................... [ 17%]
+........................................................................ [ 25%]
+.............................                                            [ 28%]
+tests/test_lists.py ..............                                       [ 30%]
+tests/test_number.py ................................................... [ 35%]
+........................................................................ [ 43%]
+........................................................................ [ 51%]
+..............................................                           [ 56%]
+tests/test_time.py ..................................................... [ 62%]
+........................................................................ [ 70%]
+........................................................................ [ 78%]
+........................................................................ [ 86%]
+........................................................................ [ 94%]
+......................................................                   [100%]
+
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.12.3-final-0 ________________
+
+Name                       Stmts   Miss  Cover
+----------------------------------------------
+src/humanize/__init__.py       9      0   100%
+src/humanize/_version.py      11      0   100%
+src/humanize/filesize.py      25      0   100%
+src/humanize/i18n.py          50      0   100%
+src/humanize/lists.py         12      0   100%
+src/humanize/number.py       173      3    98%
+src/humanize/time.py         279      0   100%
+tests/__init__.py              0      0   100%
+tests/test_benchmarks.py      40      0   100%
+tests/test_filesize.py        14      0   100%
+tests/test_i18n.py           221     48    78%
+tests/test_lists.py            8      0   100%
+tests/test_number.py          49      0   100%
+tests/test_time.py           146      0   100%
+----------------------------------------------
+TOTAL                       1037     51    95%
+Coverage HTML written to dir htmlcov
+Coverage XML written to file coverage.xml
+
+------------------------------------------------------------------------------------------------ benchmark: 15 tests -------------------------------------------------------------------------------------------------
+Name (time in ns)             Min                       Max                   Mean                 StdDev                 Median                   IQR            Outliers  OPS (Kops/s)            Rounds  Iterations
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+test_clamp               673.9865 (1.0)        186,129.0075 (2.10)        725.6735 (1.0)         821.8303 (1.0)         688.0146 (1.0)         20.0234 (1.0)     485;11216    1,378.0301 (1.0)      197551           1
+test_natural_list        808.9992 (1.20)       339,485.0064 (3.83)        966.4039 (1.33)      1,260.2893 (1.53)        833.9994 (1.21)        22.0025 (1.10)   1618;24898    1,034.7641 (0.75)     170011           1
+test_apnumber          1,106.0038 (1.64)     3,030,151.0124 (34.20)     1,471.7362 (2.03)      9,506.6029 (11.57)     1,148.9901 (1.67)        88.9995 (4.44)    127;28763      679.4696 (0.49)     117330           1
+test_ordinal           1,412.0014 (2.09)       615,832.0175 (6.95)      1,915.2904 (2.64)      2,656.5089 (3.23)      1,478.0089 (2.15)     1,048.4800 (52.36)     172;207      522.1140 (0.38)      63276           1
+test_scientific        1,628.9996 (2.42)       134,389.0035 (1.52)      1,780.2074 (2.45)      1,254.2282 (1.53)      1,687.9931 (2.45)        41.9968 (2.10)    1181;5283      561.7323 (0.41)      71613           1
+test_intcomma          1,947.0172 (2.89)       165,347.9994 (1.87)      2,064.5135 (2.84)      1,097.0377 (1.33)      2,001.0048 (2.91)        30.9956 (1.55)    1363;4352      484.3756 (0.35)      87482           1
+test_metric            1,976.9941 (2.93)       145,897.0073 (1.65)      2,182.5151 (3.01)      1,202.0994 (1.46)      2,063.9854 (3.00)        38.9991 (1.95)    1675;3069      458.1870 (0.33)      49983           1
+test_naturaldelta      2,351.9970 (3.49)       247,146.0029 (2.79)      2,567.6657 (3.54)      1,495.0228 (1.82)      2,496.9922 (3.63)        50.0004 (2.50)     419;2070      389.4588 (0.28)      36756           1
+test_naturalday        2,360.9900 (3.50)       127,021.9800 (1.43)      2,608.0680 (3.59)      1,431.7087 (1.74)      2,476.0084 (3.60)        69.9947 (3.50)    1791;3487      383.4256 (0.28)      68437           1
+test_naturalsize       2,737.0115 (4.06)        98,234.0134 (1.11)      3,027.3276 (4.17)      1,853.5531 (2.26)      2,876.0114 (4.18)        74.9715 (3.74)     478;1090      330.3243 (0.24)      23418           1
+test_intword           2,874.0033 (4.26)     2,055,977.9950 (23.20)     3,920.5538 (5.40)     13,508.4383 (16.44)     3,020.0172 (4.39)     1,796.9869 (89.74)     106;437      255.0660 (0.19)      50259           1
+test_fractional        3,320.9799 (4.93)        88,604.9820 (1.0)       3,525.8770 (4.86)      1,021.1386 (1.24)      3,422.9888 (4.98)        51.9794 (2.60)    1226;2021      283.6174 (0.21)      41448           1
+test_naturaldate       5,469.0172 (8.11)     1,579,478.9942 (17.83)     7,525.4276 (10.37)    15,177.4017 (18.47)     5,658.0175 (8.22)     4,203.2552 (209.92)     53;119      132.8828 (0.10)      11497           1
+test_naturaltime       5,517.9989 (8.19)       519,046.0070 (5.86)      6,061.6532 (8.35)      3,382.9877 (4.12)      5,673.9955 (8.25)        75.0297 (3.75)    1529;2987      164.9715 (0.12)      30689           1
+test_precisedelta     39,855.9787 (59.13)      358,390.0107 (4.04)     41,847.2806 (57.67)     6,477.1097 (7.88)     40,548.9991 (58.94)      347.9945 (17.38)    472;1201       23.8964 (0.02)       9006           1
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Legend:
+  Outliers: 1 Standard Deviation from Mean; 1.5 IQR (InterQuartile Range) from 1st Quartile and 3rd Quartile.
+  OPS: Operations Per Second, computed as 1 / Mean
+======================== 910 passed, 2 skipped in 7.89s ========================
+.pkg: _exit> python /home/ubuntu/softwaremaintenance/humanize/.venv/lib/python3.12/site-packages/pyproject_api/_backend.py True hatchling.build
+  py: OK (10.18=setup[0.90]+cmd[0.28,9.01] seconds)
+  congratulations :) (10.51 seconds)

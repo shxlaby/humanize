@@ -45,6 +45,7 @@ def naturalsize(
     """Format a number of bytes like a human-readable filesize (e.g. 10 kB).
 
     By default, decimal suffixes (kB, MB) are used.
+    Integers too large to convert to a float are formatted in scientific notation.
 
     Non-GNU modes are compatible with jinja2's `filesizeformat` filter.
 
@@ -88,7 +89,44 @@ def naturalsize(
         suffix = suffixes["decimal"]
 
     base = 1024 if (gnu or binary) else 1000
-    bytes_ = float(value)
+    try:
+        bytes_ = float(value)
+    except OverflowError:
+        if not isinstance(value, int):
+            raise
+
+        from decimal import Decimal, localcontext
+        from re import fullmatch
+
+        match = fullmatch(r"%([-+#0 ]*)(\d*)(?:\.(\d+))?([fFeEgG])", format)
+        if match is None:
+            raise ValueError(
+                "format must use a floating-point conversion for very large integers"
+            ) from None
+
+        flags, width, precision, conversion = match.groups()
+        precision = precision or "6"
+        alignment = "<" if "-" in flags else ""
+        sign = "+" if "+" in flags else " " if " " in flags else ""
+        alternate = "#" if "#" in flags else ""
+        zero = "0" if "0" in flags and not alignment else ""
+        format_type = {"f": "e", "F": "E"}.get(conversion, conversion)
+        format_spec = (
+            f"{alignment}{sign}{alternate}{zero}{width}.{precision}{format_type}"
+        )
+
+        abs_bytes = abs(value)
+        exp = len(suffix)
+        while exp > 0 and abs_bytes < base**exp:
+            exp -= 1
+
+        with localcontext() as context:
+            context.prec = max(context.prec, int(precision) + 10)
+            mantissa = Decimal(value) / Decimal(base**exp)
+            formatted = mantissa.__format__(format_spec)
+
+        space = "" if gnu else " "
+        return f"{formatted}{space}{_(suffix[exp - 1])}"
     abs_bytes = abs(bytes_)
 
     if abs_bytes == 1 and not gnu:

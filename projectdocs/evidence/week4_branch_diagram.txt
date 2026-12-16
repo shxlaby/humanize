@@ -1,0 +1,8 @@
+             A1 ------------------\
+            /                      M1 -------- M2 (main)
+base ------+----------------------/             /
+            \                                  /
+             B1 ------------------------------/
+
+A1 and B1 are the feature commits; M1 merges feature A and M2 merges feature B
+after resolving the same-line conflict.

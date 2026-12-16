@@ -1,0 +1,163 @@
+.pkg: _optional_hooks> python /home/ubuntu/softwaremaintenance/humanize/.venv/lib/python3.12/site-packages/pyproject_api/_backend.py True hatchling.build
+.pkg: get_requires_for_build_editable> python /home/ubuntu/softwaremaintenance/humanize/.venv/lib/python3.12/site-packages/pyproject_api/_backend.py True hatchling.build
+.pkg: build_editable> python /home/ubuntu/softwaremaintenance/humanize/.venv/lib/python3.12/site-packages/pyproject_api/_backend.py True hatchling.build
+py: install_package> python -I -m pip install --force-reinstall --no-deps /home/ubuntu/softwaremaintenance/humanize/.tox/.tmp/package/34/humanize-4.17.1.dev18-py3-none-any.whl
+py: commands_pre[0]> pybabel --quiet compile --directory src/humanize/locale --domain humanize
+py: commands[0]> .tox/py/bin/python -m pytest --cov humanize --cov tests --cov-report html --cov-report term --cov-report xml
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0
+codspeed: 5.1.0 (disabled, mode: walltime, callgraph: enabled, timer_resolution: 1.0ns)
+cachedir: .tox/py/.pytest_cache
+benchmark: 5.3.1 (defaults: timer=time.perf_counter disable_gc=False min_rounds=5 min_time=0.000005 max_time=1.0 calibration_precision=10 warmup=False warmup_iterations=100000)
+rootdir: /home/ubuntu/softwaremaintenance/humanize
+configfile: pyproject.toml
+testpaths: src, tests
+plugins: cov-7.1.0, benchmark-5.3.1, codspeed-5.1.0
+collected 920 items
+
+src/humanize/filesize.py .                                               [  0%]
+src/humanize/lists.py .                                                  [  0%]
+src/humanize/number.py ........                                          [  1%]
+src/humanize/time.py .....                                               [  1%]
+tests/test_benchmarks.py ...............                                 [  3%]
+tests/test_filesize.py ................................................. [  8%]
+....................................F                                    [ 12%]
+tests/test_i18n.py ss................................................... [ 18%]
+........................................................................ [ 26%]
+.............................                                            [ 29%]
+tests/test_lists.py ..............                                       [ 30%]
+tests/test_number.py ................................................... [ 36%]
+........................................................................ [ 44%]
+........................................................................ [ 52%]
+..............................................                           [ 57%]
+tests/test_time.py ..................................................... [ 62%]
+........................................................................ [ 70%]
+........................................................................ [ 78%]
+........................................................................ [ 86%]
+........................................................................ [ 94%]
+......................................................                   [100%]
+
+=================================== FAILURES ===================================
+_______________ test_naturalsize_integer_larger_than_float_range _______________
+
+    def test_naturalsize_integer_larger_than_float_range() -> None:
+>       assert humanize.naturalsize(10**400) == "1.0e+370 QB"
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_filesize.py:143: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+value = 100000000000000000...0000000000000000000, binary = False, gnu = False
+format = '%.1f'
+
+    def naturalsize(
+        value: float | str,
+        binary: bool = False,
+        gnu: bool = False,
+        format: str = "%.1f",
+    ) -> str:
+        """Format a number of bytes like a human-readable filesize (e.g. 10 kB).
+    
+        By default, decimal suffixes (kB, MB) are used.
+    
+        Non-GNU modes are compatible with jinja2's `filesizeformat` filter.
+    
+        Examples:
+            ```pycon
+            >>> naturalsize(3000000)
+            '3.0 MB'
+            >>> naturalsize(300, False, True)
+            '300B'
+            >>> naturalsize(3000, False, True)
+            '2.9K'
+            >>> naturalsize(3000, False, True, "%.3f")
+            '2.930K'
+            >>> naturalsize(3000, True)
+            '2.9 KiB'
+            >>> naturalsize(10**28)
+            '10.0 RB'
+            >>> naturalsize(10**34 * 3)
+            '30000.0 QB'
+            >>> naturalsize(-4096, True)
+            '-4.0 KiB'
+    
+            ```
+    
+        Args:
+            value (int, float, str): Number of bytes to convert.
+            binary (bool): If `True`, uses binary suffixes (KiB, MiB) with base
+                2<sup>10</sup> instead of 10<sup>3</sup>.
+            gnu (bool): If `True`, the binary argument is ignored and GNU-style
+                (`ls -sh` style) prefixes are used (K, M) with the 2**10 definition.
+            format (str): Custom formatter.
+    
+        Returns:
+            str: Human readable representation of a filesize.
+        """
+        if gnu:
+            suffix = suffixes["gnu"]
+        elif binary:
+            suffix = suffixes["binary"]
+        else:
+            suffix = suffixes["decimal"]
+    
+        base = 1024 if (gnu or binary) else 1000
+>       bytes_ = float(value)
+                 ^^^^^^^^^^^^
+E       OverflowError: int too large to convert to float
+
+src/humanize/filesize.py:91: OverflowError
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.12.3-final-0 ________________
+
+Name                       Stmts   Miss  Cover
+----------------------------------------------
+src/humanize/__init__.py       9      0   100%
+src/humanize/_version.py      11      0   100%
+src/humanize/filesize.py      25      0   100%
+src/humanize/i18n.py          50      0   100%
+src/humanize/lists.py         12      0   100%
+src/humanize/number.py       173      3    98%
+src/humanize/time.py         279      0   100%
+tests/__init__.py              0      0   100%
+tests/test_benchmarks.py      40      0   100%
+tests/test_filesize.py        24      0   100%
+tests/test_i18n.py           221     48    78%
+tests/test_lists.py            8      0   100%
+tests/test_number.py          49      0   100%
+tests/test_time.py           146      0   100%
+----------------------------------------------
+TOTAL                       1047     51    95%
+Coverage HTML written to dir htmlcov
+Coverage XML written to file coverage.xml
+
+------------------------------------------------------------------------------------------------- benchmark: 15 tests -------------------------------------------------------------------------------------------------
+Name (time in ns)             Min                       Max                   Mean                 StdDev                 Median                   IQR             Outliers  OPS (Kops/s)            Rounds  Iterations
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+test_clamp               679.9819 (1.0)        347,138.9937 (14.01)       741.5534 (1.0)         878.8787 (2.43)        701.9844 (1.0)         27.0084 (3.78)      329;9727    1,348.5205 (1.0)      190223           1
+test_natural_list        742.4304 (1.09)       427,202.4297 (17.24)       873.0245 (1.18)      1,350.6177 (3.73)        757.7141 (1.08)         7.1429 (1.0)      968;28993    1,145.4432 (0.85)     184128           7
+test_apnumber          1,105.0142 (1.63)        49,096.9978 (1.98)      1,163.9127 (1.57)        361.9603 (1.0)       1,135.0203 (1.62)        28.9874 (4.06)     1774;4464      859.1710 (0.64)     126247           1
+test_ordinal           1,403.0084 (2.06)        43,767.0096 (1.77)      1,521.3608 (2.05)        373.3457 (1.03)      1,495.0056 (2.13)        39.0282 (5.46)     1238;4329      657.3063 (0.49)     103886           1
+test_scientific        1,635.9845 (2.41)       160,111.9875 (6.46)      1,787.3384 (2.41)      1,015.1770 (2.80)      1,716.9805 (2.45)        49.0109 (6.86)     1568;3307      559.4911 (0.41)      86103           1
+test_intcomma          1,948.0067 (2.86)        53,773.9834 (2.17)      2,047.5064 (2.76)        457.4925 (1.26)      2,009.0083 (2.86)        33.0037 (4.62)     1173;3939      488.3990 (0.36)      94384           1
+test_metric            1,987.9953 (2.92)        73,650.9974 (2.97)      2,139.4764 (2.89)        687.3065 (1.90)      2,069.9808 (2.95)        35.9723 (5.04)     1386;2733      467.4041 (0.35)      60769           1
+test_naturaldelta      2,363.9877 (3.48)        24,776.0036 (1.0)       2,544.8780 (3.43)        474.5444 (1.31)      2,504.9958 (3.57)        53.9876 (7.56)      571;1377      392.9461 (0.29)      43732           1
+test_naturalday        2,436.9801 (3.58)        41,977.0076 (1.69)      2,634.7229 (3.55)        668.2033 (1.85)      2,556.9752 (3.64)        50.9899 (7.14)     1856;2747      379.5466 (0.28)      73121           1
+test_naturalsize       2,763.0012 (4.06)        64,249.0049 (2.59)      2,965.6282 (4.00)        756.5063 (2.09)      2,885.0045 (4.11)        48.9817 (6.86)     1242;2232      337.1967 (0.25)      54511           1
+test_intword           2,890.0104 (4.25)        97,829.0045 (3.95)      3,109.9127 (4.19)      1,129.5038 (3.12)      3,010.9950 (4.29)        52.9981 (7.42)     1458;2332      321.5524 (0.24)      57426           1
+test_fractional        3,299.0065 (4.85)       301,180.9895 (12.16)     3,526.5659 (4.76)      1,989.0640 (5.50)      3,376.9757 (4.81)        44.9945 (6.30)     1116;2901      283.5620 (0.21)      42303           1
+test_naturaltime       5,559.9958 (8.18)       103,398.0225 (4.17)      6,256.7355 (8.44)      2,085.5819 (5.76)      5,791.9824 (8.25)       116.9974 (16.38)    2160;2794      159.8278 (0.12)      32500           1
+test_naturaldate       5,592.9995 (8.23)        98,820.0190 (3.99)      6,173.1287 (8.32)      2,182.8167 (6.03)      5,750.0147 (8.19)        82.0146 (11.48)    1339;1704      161.9924 (0.12)      17208           1
+test_precisedelta     40,054.9907 (58.91)    3,160,837.9795 (127.58)   49,776.2370 (67.12)    56,885.0979 (157.16)   40,910.9925 (58.28)    5,156.0201 (721.84)     65;2014       20.0899 (0.01)       9940           1
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Legend:
+  Outliers: 1 Standard Deviation from Mean; 1.5 IQR (InterQuartile Range) from 1st Quartile and 3rd Quartile.
+  OPS: Operations Per Second, computed as 1 / Mean
+=========================== short test summary info ============================
+FAILED tests/test_filesize.py::test_naturalsize_integer_larger_than_float_range
+=================== 1 failed, 917 passed, 2 skipped in 9.52s ===================
+py: exit 1 (10.87 seconds) /home/ubuntu/softwaremaintenance/humanize> .tox/py/bin/python -m pytest --cov humanize --cov tests --cov-report html --cov-report term --cov-report xml pid=198475
+.pkg: _exit> python /home/ubuntu/softwaremaintenance/humanize/.venv/lib/python3.12/site-packages/pyproject_api/_backend.py True hatchling.build
+  py: FAIL code 1 (13.62=setup[2.41]+cmd[0.34,10.87] seconds)
+  evaluation failed :( (13.99 seconds)

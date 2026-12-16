@@ -1,0 +1,14 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0 -- /home/ubuntu/softwaremaintenance/humanize/.tox/py/bin/python
+codspeed: 5.1.0 (disabled, mode: walltime, callgraph: enabled, timer_resolution: 1.0ns)
+cachedir: .pytest_cache
+benchmark: 5.3.1 (defaults: timer=time.perf_counter disable_gc=False min_rounds=5 min_time=0.000005 max_time=1.0 calibration_precision=10 warmup=False warmup_iterations=100000)
+rootdir: /home/ubuntu/softwaremaintenance/humanize
+configfile: pyproject.toml
+plugins: cov-7.1.0, benchmark-5.3.1, codspeed-5.1.0
+collecting ... collected 2 items
+
+tests/test_filesize.py::test_naturalsize_integer_larger_than_float_range PASSED [ 50%]
+tests/test_filesize.py::test_naturalsize_large_integer_custom_precision PASSED [100%]
+
+============================== 2 passed in 0.05s ===============================

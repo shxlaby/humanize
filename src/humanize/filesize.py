@@ -70,7 +70,7 @@ def naturalsize(
         ```
 
     Args:
-        value (int, float, str): Integer to convert.
+        value (int, float, str): Number of bytes to convert.
         binary (bool): If `True`, uses binary suffixes (KiB, MiB) with base
             2<sup>10</sup> instead of 10<sup>3</sup>.
         gnu (bool): If `True`, the binary argument is ignored and GNU-style

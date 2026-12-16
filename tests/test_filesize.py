@@ -105,3 +105,7 @@ def test_naturalsize(test_args: list[int] | list[int | bool], expected: str) -> 
 
 def test_naturalsize_zero() -> None:
     assert humanize.naturalsize(0) == "0 Bytes"
+
+
+def test_naturalsize_custom_format_rounding_at_unit_boundary() -> None:
+    assert humanize.naturalsize(999_500, format="%.0f") == "1 MB"

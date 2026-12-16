@@ -124,3 +124,16 @@ def test_naturalsize_basic_counts_aaa(byte_count: int, expected: str) -> None:
 
     # Assert
     assert result == expected
+
+
+@pytest.mark.parametrize(
+    ("value", "expected"),
+    [
+        (0, "0 Bytes"),
+        (-1024, "-1.0 kB"),
+        (3 * 10**34, "30000.0 QB"),
+        (1.5, "1 Bytes"),
+    ],
+)
+def test_naturalsize_edge_cases(value: int | float, expected: str) -> None:
+    assert humanize.naturalsize(value) == expected
